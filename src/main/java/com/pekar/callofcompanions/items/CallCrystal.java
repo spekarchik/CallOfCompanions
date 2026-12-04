@@ -309,7 +309,7 @@ public class CallCrystal extends ModItem implements ITooltipProvider
 
     private void playSummonSound(ServerLevel level, BlockPos pos)
     {
-        level.playSound(null, pos, SoundEvents.AMETHYST_CLUSTER_HIT, SoundSource.PLAYERS, 1.0F, 1.0F);
+        level.playSound(null, pos, SoundEvents.AMETHYST_CLUSTER.hitSound().orElseThrow().value(), SoundSource.PLAYERS, 1.0F, 1.0F);
     }
 
     private void playUpdateCrystalSound(ServerLevel level, BlockPos pos)
