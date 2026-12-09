@@ -40,6 +40,7 @@ import java.time.Instant;
 import java.time.ZoneId;
 import java.time.format.DateTimeFormatter;
 import java.time.format.DateTimeParseException;
+import java.util.LinkedHashSet;
 import java.util.UUID;
 import java.util.function.Consumer;
 
@@ -49,7 +50,7 @@ public class CallCrystal extends ModItem implements ITooltipProvider
 
     public CallCrystal(Properties properties)
     {
-        super(properties);
+        super(properties.component(DataComponents.TOOLTIP_DISPLAY, new TooltipDisplay(false, false, new LinkedHashSet<>())));
     }
 
     @Override
