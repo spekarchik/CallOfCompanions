@@ -1,5 +1,10 @@
 ## 📦 Version 1.12.4
 
+- Now supports Minecraft 26.4
+
+
+## 📦 Version 1.12.4
+
 ### 📝 Improvements
 - Optimized texture files by removing unnecessary metadata.
 - No gameplay changes.
