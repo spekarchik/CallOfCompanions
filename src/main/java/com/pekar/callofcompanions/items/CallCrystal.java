@@ -351,11 +351,11 @@ public class CallCrystal extends ModItem implements ITooltipProvider
                 var status = companionEntry.positionStatus() == PositionStatus.LOST ? "" : "✓";
                 if (hasShiftDown())
                 {
-                    status += "   \n" + getTimeString(level, companionEntry.timestamp(), companionEntry.gameTimestamp());
+                    status += getTimeString(level, companionEntry.timestamp(), companionEntry.gameTimestamp());
                 }
                 else if (hasAltDown() && ClientConfig.TOOLTIP_SHOW_LAST_POSITION.isTrue())
                 {
-                    status += "   \n" + getAnimalLocationString(companionEntry);
+                    status += getAnimalLocationString(companionEntry);
                 }
 
                 String ownerName;
