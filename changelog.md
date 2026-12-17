@@ -1,6 +1,6 @@
 ## 📦 Version 1.12.4
 
-- Now supports Minecraft 26.4
+- Now supports Minecraft 26.4.1
 
 
 ## 📦 Version 1.12.4
